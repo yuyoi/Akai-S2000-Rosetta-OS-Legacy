@@ -2,11 +2,15 @@
 
 <p align="center"><a href="https://discord.gg/R3CQkFdRtf"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Join the Discord"></a></p>
 
-# Akai S2000 Rosetta OS: the Akai S2000 mod (custom firmware + effects without the EB16)
+# Akai S2000 Rosetta OS Legacy: the 0.33 version, for the stock 16x2 screen
+
+> **This is the old version, kept as it was at 0.33.** Floppy or Gotek boot, the S2000's own screen, nothing to solder.
+> New work happens in **[Akai-S2000-Rosetta-OS](https://github.com/yuyoi/Akai-S2000-Rosetta-OS)**: the colour screen, the phone
+> panel and sounds over Wi-Fi. Want the build that is proven on hardware? That is **0.28** ([Status](#status-work-in-progress-)).
 
 A free mod for the **Akai S2000 (S-2000)** sampler: reverb, echo and reverse delay with no EB16 effects board.
 Boots from a Gotek, tested on real hardware. Work in progress: see [Status](#status-work-in-progress-).
-Landing page: [yuyoi.github.io/Akai-S2000-Rosetta-OS](https://yuyoi.github.io/Akai-S2000-Rosetta-OS/).
+Landing page of the new version: [yuyoi.github.io/Akai-S2000-Rosetta-OS](https://yuyoi.github.io/Akai-S2000-Rosetta-OS/).
 
 **New tricks for the Akai S2000 sampler.** Rosetta OS is a patch kit for the stock **OS 2.0**: you build a boot
 floppy image from **your own** S2000 OS disk and boot it from a Gotek (FlashFloppy). It unlocks the voice chip's
